@@ -1,0 +1,12 @@
+torch>=2.2
+gymnasium[atari]>=0.29
+shimmy>=2.0
+ale-py>=0.8
+autorom[accept-rom-license]>=0.6
+numpy>=1.24
+tensorboard>=2.14
+tqdm>=4.65
+PyYAML>=6.0
+matplotlib>=3.7
+pillow>=9.5
+imageio[pyav]>=2.31

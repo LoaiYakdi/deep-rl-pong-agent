@@ -1,0 +1,11 @@
+seed: 42
+total_episodes: 800
+gamma: 0.99
+learning_rate: 0.00025
+entropy_coef: 0.001
+normalize_returns: true
+gradient_clip: 5.0
+log_smoothing: 0.95
+save_every: 50
+eval_interval: 50
+max_episode_steps: 6000

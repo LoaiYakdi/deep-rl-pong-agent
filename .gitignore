@@ -1,0 +1,45 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+venv-rl/
+
+# Config / environment artifacts
+.env
+.env.*
+
+# Editor directories and files
+.idea/
+.vscode/
+
+# Python packaging / build artifacts
+build/
+dist/
+*.egg-info/
+
+# Logs and runtime artifacts
+runs/
+wandb/
+*.log
+
+# TensorBoard checkpoints
+events.out.tfevents.*
+
+# Videos and generated media
+*.mp4
+*.gif
+
+# OS files
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# Test / profiling caches
+.pytest_cache/
+.mypy_cache/
+.coverage
+coverage.xml
